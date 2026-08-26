@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>שירותי ברית מילה — הרב ד"ר אשר טרגין, רופא מוהל</title>
+    <meta name="description" content="הרב ד&quot;ר אשר טרגין — רופא מוהל בעל ניסיון עשיר. ביצוע ברית מילה בבטיחות רפואית גבוהה, שילוב בין הלכה לרפואה, ליווי משפחתי ורגשי." />
+    <meta name="author" content="אשר טרגין" />
+    <link rel="canonical" href="https://ataragin-png.github.io/Divritoah/brit-mila.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ataragin-png.github.io/Divritoah/brit-mila.html" />
+    <meta property="og:title" content="שירותי ברית מילה — הרב ד&quot;ר אשר טרגין, רופא מוהל" />
+    <meta property="og:description" content="ביצוע ברית מילה בבטיחות רפואית גבוהה, שילוב בין הלכה לרפואה, ליווי משפחתי ורגשי." />
+    <meta property="og:image" content="https://ataragin-png.github.io/Divritoah/brit-mila-hero.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      :root {
+        --bm-navy: #2c3e50;
+        --bm-navy-light: #4a5f75;
+        --bm-panel: rgba(250, 248, 245, 0.96);
+        --bm-teal: #4ba3a3;
+        --bm-coral: #d98a90;
+      }
+
+      body { font-family: 'Assistant', sans-serif; }
+
+      /* ── Hero ── */
+      .bm-hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: #1e2a35 url('brit-mila-hero.jpg') no-repeat center / cover;
+      }
+      .bm-hero::before {
+        content: '';
+        position: absolute; inset: 0;
+        background: linear-gradient(to left, transparent 30%, var(--bm-panel) 62%);
+      }
+      html[dir="rtl"] .bm-hero::before {
+        background: linear-gradient(to right, var(--bm-panel) 0%, var(--bm-panel) 38%, transparent 68%);
+      }
+      .bm-hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 540px;
+        padding: 120px 6vw 60px;
+      }
+      .bm-eyebrow {
+        font-family: 'Playfair Display', serif;
+        font-size: 22px;
+        color: var(--bm-navy-light);
+        margin-bottom: 6px;
+      }
+      .bm-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 48px;
+        font-weight: 600;
+        color: var(--bm-navy);
+        margin-bottom: 20px;
+      }
+      .bm-hr {
+        width: 70px;
+        height: 2px;
+        background: var(--gold);
+        margin-bottom: 24px;
+      }
+      .bm-list-label {
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--bm-navy);
+        margin-bottom: 12px;
+      }
+      .bm-list {
+        list-style: none;
+        margin-bottom: 30px;
+      }
+      .bm-list li {
+        position: relative;
+        padding-right: 20px;
+        margin-bottom: 9px;
+        font-size: 16px;
+        color: #3a3a3a;
+        line-height: 1.5;
+      }
+      .bm-list li::before {
+        content: '';
+        position: absolute;
+        right: 0; top: 9px;
+        width: 6px; height: 6px;
+        border-radius: 50%;
+        background: var(--bm-navy-light);
+      }
+      .bm-cta {
+        display: inline-block;
+        background: var(--bm-navy-light);
+        color: #fff;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+        padding: 12px 34px;
+        border-radius: 3px;
+        margin-bottom: 30px;
+        transition: background 0.2s;
+      }
+      .bm-cta:hover { background: var(--bm-navy); }
+
+      .bm-contact-row {
+        display: flex;
+        gap: 14px;
+      }
+      .bm-contact-btn {
+        width: 48px; height: 48px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        text-decoration: none;
+        color: #fff;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        transition: transform 0.2s;
+      }
+      .bm-contact-btn:hover { transform: translateY(-2px); }
+      .bm-contact-btn.phone { background: var(--bm-navy); }
+      .bm-contact-btn.whatsapp { background: var(--bm-teal); }
+      .bm-contact-btn.email { background: var(--bm-coral); }
+
+      /* ── About section ── */
+      .bm-about {
+        background: var(--cream);
+        padding: 90px 6vw;
+      }
+      .bm-about-inner {
+        max-width: 1000px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .bm-about-heading {
+        font-family: 'Playfair Display', serif;
+        font-size: 34px;
+        color: var(--bm-navy);
+        margin-bottom: 22px;
+        text-align: center;
+      }
+      .bm-about-heading-en {
+        text-align: center;
+        color: var(--ink-muted);
+        font-size: 15px;
+        margin-bottom: 40px;
+        font-family: 'Inter', sans-serif;
+      }
+      .bm-bio p {
+        font-size: 17px;
+        line-height: 1.9;
+        color: #3a3a3a;
+        margin-bottom: 18px;
+      }
+      .bm-bio strong { color: var(--bm-navy); }
+      .bm-bio-en {
+        margin-top: 26px;
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        line-height: 1.8;
+        color: var(--ink-muted);
+        text-align: left;
+        direction: ltr;
+      }
+      .bm-gallery img {
+        width: 100%;
+        border-radius: 6px;
+        box-shadow: 0 10px 30px rgba(44,31,14,0.15);
+      }
+
+      @media (max-width: 860px) {
+        .bm-hero::before { background: linear-gradient(to top, var(--bm-panel) 55%, transparent 100%); }
+        .bm-hero { align-items: flex-end; background-position: center 20%; }
+        .bm-hero-content { max-width: 100%; padding: 40px 24px 48px; }
+        .bm-title { font-size: 36px; }
+        .bm-about-inner { grid-template-columns: 1fr; }
+        .bm-gallery { order: -1; max-width: 320px; margin: 0 auto 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav>
+        <a href="index.html" class="back-link">← חזרה</a>
+        <span class="nav-name">א.ט</span>
+      </nav>
+    </header>
+
+    <main style="display:block;">
+      <!-- Hero -->
+      <section class="bm-hero">
+        <div class="bm-hero-content">
+          <p class="bm-eyebrow">הרב ד"ר אשר טרגין</p>
+          <h1 class="bm-title">רופא מוהל</h1>
+          <div class="bm-hr"></div>
+
+          <p class="bm-list-label">עיקרי ברית המילה</p>
+          <ul class="bm-list">
+            <li>ביצוע ברית המילה</li>
+            <li>שמירה על בטיחות רפואית</li>
+            <li>בדיקה רפואית לפני הברית</li>
+            <li>ביצוע אלחוש מתאים</li>
+            <li>טיפול לאחר הברית</li>
+            <li>מעקב רפואי</li>
+            <li>שילוב בין הלכה לרפואה</li>
+            <li>ליווי משפחתי ורגשי</li>
+          </ul>
+
+          <a href="#about" class="bm-cta">אודות</a>
+
+          <div class="bm-contact-row">
+            <a class="bm-contact-btn phone" href="tel:052-347-7963" title="התקשרו" aria-label="התקשרו">📞</a>
+            <a class="bm-contact-btn whatsapp" href="https://wa.me/972523477963" title="וואטסאפ" aria-label="וואטסאפ" target="_blank" rel="noopener">💬</a>
+            <a class="bm-contact-btn email" href="mailto:ataragin@gmail.com" title="דוא&quot;ל" aria-label="דוא&quot;ל">✉️</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="bm-about" id="about">
+        <h2 class="bm-about-heading">אודות</h2>
+        <p class="bm-about-heading-en">About</p>
+        <div class="bm-about-inner">
+          <div class="bm-bio">
+            <p><strong>הרב ד"ר אשר טרגין — רב ורופא, מוהל בעל ניסיון עשיר.</strong></p>
+            <p>משלב ידע רפואי וניסיון קליני ברפואה דחופה עם גישה תורנית ואנושית. מבצע בריתות לתינוקות באחריות, ברגישות ובמקצועיות רפואית גבוהה, תוך הקפדה על סטריליות, ביטחון ורוגע להורים ולתינוק.</p>
+            <p>החיבור בין עולם הרפואה לעולם ההלכה מעניק חוויית ברית מילה בטוחה, רגועה ומלאת משמעות.</p>
+
+            <div class="bm-bio-en">
+              <p><strong>Rabbi Dr. Asher Taragin</strong> – Rabbi and Physician, Experienced Mohel.</p>
+              <p>Combining extensive medical knowledge and clinical experience in emergency medicine with a compassionate and spiritual approach. Performs circumcisions with utmost care, precision, and sensitivity, ensuring a sterile, safe, and calm environment for both parents and baby.</p>
+              <p>The unique integration of medicine and Jewish tradition provides a meaningful, safe, and serene Brit Milah experience.</p>
+            </div>
+
+            <div class="bm-contact-row" style="margin-top:28px;">
+              <a class="bm-contact-btn phone" href="tel:052-347-7963" title="התקשרו" aria-label="התקשרו">📞</a>
+              <a class="bm-contact-btn whatsapp" href="https://wa.me/972523477963" title="וואטסאפ" aria-label="וואטסאפ" target="_blank" rel="noopener">💬</a>
+              <a class="bm-contact-btn email" href="mailto:ataragin@gmail.com" title="דוא&quot;ל" aria-label="דוא&quot;ל">✉️</a>
+            </div>
+          </div>
+
+          <div class="bm-gallery">
+            <a href="brit-mila-gallery.jpg" target="_blank" rel="noopener">
+              <img src="brit-mila-gallery.jpg" alt="הרב אשר טרגין מבצע ברית מילה" />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Asher Taragin</p>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
