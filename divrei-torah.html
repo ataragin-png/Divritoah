@@ -315,6 +315,15 @@
         <!-- Torah list -->
         <div class="torah-grid" id="torah-grid">
           <!-- STATIC-LIST-START -->
+          <a class="static-link" href="files/avoda-ivrit.pdf">עבודה עברית? — שעבוד עבד כנעני</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · פרשת בהר · הלכה ומשפט</span><br/>
+          <a class="static-link" href="files/teshuva-breslov.pdf">תשובה בנוסח ברסלב — שתיקה, בקיאות ותשובה על תשובה</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · אמונה והשקפה</span><br/>
+          <a class="static-link" href="files/olam-haregesh.pdf">עולם הרגש — בין הרב סולובייצ&#x27;יק למרטין בובר</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · אמונה והשקפה</span><br/>
+          <a class="static-link" href="files/ptur-chatan-sukka.pdf">פטור חתן ממצוות סוכה</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · חג הסוכות · מועדים וזמנים</span><br/>
+          <a class="static-link" href="files/nevuot-yeshaya.pdf">ישעיהו כבן כרך — על אופי נבואותיו</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · אמונה והשקפה</span><br/>
+          <a class="static-link" href="files/trumat-maaser.pdf">תרומת מעשר — תרומה או מעשר?</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · פרשת קרח · הלכה ומשפט</span><br/>
+          <a class="static-link" href="files/nochri-shehika.pdf">נכרי שהכה ישראל — משה והמצרי</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · פרשת שמות · פרשת השבוע</span><br/>
+          <a class="static-link" href="files/tehilim-12.pdf">תהלים יב — &quot;כי פסו אמונים&quot;</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · אמונה והשקפה</span><br/>
+          <a class="static-link" href="files/tzedaka-beyameinu.pdf">מצוות צדקה בימינו — מיהו עני, ועל מי החובה?</a> <span class="static-meta">אשר טרגין · דף קשר, ישיבת הר עציון · הלכה ומשפט</span><br/>
           <a class="static-link" href="files/taam-brit-mila.pdf">טעם מצוות ברית מילה — סימן, קרבן ותיקון</a> <span class="static-meta">אשר טרגין · ברית מילה</span><br/>
           <a class="static-link" href="files/koach-hadimyon.pdf">כוח הדמיון בעבודת ה&#x27;</a> <span class="static-meta">אשר טרגין · אמונה והשקפה</span><br/>
           <a class="static-link" href="files/tikrovet-avoda-zara.pdf">תקרובת עבודה זרה — זיקה לאליל או מרד בה&#x27;?</a> <span class="static-meta">אשר טרגין · הלכה ומשפט</span><br/>
@@ -450,6 +459,15 @@
 
       // ── FILES array — each entry added here by the admin tool ──
       const FILES = [
+  { title: "עבודה עברית? — שעבוד עבד כנעני", meta: "אשר טרגין · דף קשר, ישיבת הר עציון · פרשת בהר", file: "files/avoda-ivrit.pdf", category: "הלכה ומשפט" },
+  { title: "תשובה בנוסח ברסלב — שתיקה, בקיאות ותשובה על תשובה", meta: "אשר טרגין · דף קשר, ישיבת הר עציון", file: "files/teshuva-breslov.pdf", category: "אמונה והשקפה" },
+  { title: "עולם הרגש — בין הרב סולובייצ'יק למרטין בובר", meta: "אשר טרגין · דף קשר, ישיבת הר עציון", file: "files/olam-haregesh.pdf", category: "אמונה והשקפה" },
+  { title: "פטור חתן ממצוות סוכה", meta: "אשר טרגין · דף קשר, ישיבת הר עציון · חג הסוכות", file: "files/ptur-chatan-sukka.pdf", category: "מועדים וזמנים" },
+  { title: "ישעיהו כבן כרך — על אופי נבואותיו", meta: "אשר טרגין · דף קשר, ישיבת הר עציון", file: "files/nevuot-yeshaya.pdf", category: "אמונה והשקפה" },
+  { title: "תרומת מעשר — תרומה או מעשר?", meta: "אשר טרגין · דף קשר, ישיבת הר עציון · פרשת קרח", file: "files/trumat-maaser.pdf", category: "הלכה ומשפט" },
+  { title: "נכרי שהכה ישראל — משה והמצרי", meta: "אשר טרגין · דף קשר, ישיבת הר עציון · פרשת שמות", file: "files/nochri-shehika.pdf", category: "פרשת השבוע" },
+  { title: "תהלים יב — \"כי פסו אמונים\"", meta: "אשר טרגין · דף קשר, ישיבת הר עציון", file: "files/tehilim-12.pdf", category: "אמונה והשקפה" },
+  { title: "מצוות צדקה בימינו — מיהו עני, ועל מי החובה?", meta: "אשר טרגין · דף קשר, ישיבת הר עציון", file: "files/tzedaka-beyameinu.pdf", category: "הלכה ומשפט" },
   { title: "טעם מצוות ברית מילה — סימן, קרבן ותיקון", meta: "אשר טרגין", file: "files/taam-brit-mila.pdf", category: "ברית מילה" },
   { title: "כוח הדמיון בעבודת ה'", meta: "אשר טרגין", file: "files/koach-hadimyon.pdf", category: "אמונה והשקפה" },
   { title: "תקרובת עבודה זרה — זיקה לאליל או מרד בה'?", meta: "אשר טרגין", file: "files/tikrovet-avoda-zara.pdf", category: "הלכה ומשפט" },
